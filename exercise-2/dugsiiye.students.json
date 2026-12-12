@@ -1,0 +1,64 @@
+[{
+  "_id": {
+    "$oid": "6b1cfba43cc59e4bbb515295"
+  },
+  "name": "osman",
+  "age": 24,
+  "email": "os@gmail.com",
+  "address": {
+    "district": "Tadgoura",
+    "street": "shehem-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515296"
+  },
+  "name": "xamdi",
+  "age": 18,
+  "email": "ah@mail.com",
+  "address": {
+    "district": "Tadgoura",
+    "street": "shehem-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515297"
+  },
+  "name": "omar",
+  "age": 19,
+  "email": "as@gmail.com",
+  "address": {
+    "district": "ali-sabieh",
+    "street": "tallan-st"
+  },
+  "coursess": [
+    "React",
+    "mongoDB"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515299"
+  },
+  "name": "yacin",
+  "age": 21,
+  "email": "yacin@gmail.edu",
+  "address": {
+    "district": "arta",
+    "street": "arta-st"
+  },
+  "Courses": [
+    "databse",
+    "node.js"
+  ]
+}]
