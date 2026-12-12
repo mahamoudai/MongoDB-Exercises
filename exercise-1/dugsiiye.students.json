@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "6b1cfba43cc59e4bbb515295"
+  },
+  "name": "Ahmed",
+  "age": "22",
+  "email": "ah@mail.com",
+  "address": {
+    "district": "Tadgoura",
+    "street": "shehem-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515296"
+  },
+  "name": "Ahmed",
+  "age": 22,
+  "email": "ah@mail.com",
+  "address": {
+    "district": "Tadgoura",
+    "street": "shehem-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515297"
+  },
+  "name": "asma",
+  "age": 19,
+  "email": "as@mail.com",
+  "address": {
+    "district": "ali-sabieh",
+    "street": "tallan-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515298"
+  },
+  "name": "mouna",
+  "age": 21,
+  "email": "mou@mail.com",
+  "address": {
+    "district": "douda",
+    "street": "douda-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1cffd13cc59e4bbb515299"
+  },
+  "name": "yacin",
+  "age": 25,
+  "email": "ya@mail.com",
+  "address": {
+    "district": "arta",
+    "street": "arta-st"
+  },
+  "Courses": [
+    "MongoDB",
+    "React"
+  ]
+}]
