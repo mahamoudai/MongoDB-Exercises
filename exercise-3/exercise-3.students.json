@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "6b1d6b483302f7c3ed6ceeaf"
+  },
+  "name": "omar",
+  "age": 22,
+  "email": "omaros@dugsiiye.com",
+  "points": 40,
+  "courses": [
+    "full-stack-mern",
+    "React",
+    "Next.js"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d6b483302f7c3ed6ceeb0"
+  },
+  "name": "asma",
+  "age": 22,
+  "email": "asma@mail.com",
+  "points": 40,
+  "courses": [
+    "tailwind"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d6b483302f7c3ed6ceeb1"
+  },
+  "name": "mouna",
+  "age": 22,
+  "email": "mouna@mail.com",
+  "points": 30,
+  "courses": [
+    "MongoDB",
+    "js",
+    "tailwindcss"
+  ]
+}]
