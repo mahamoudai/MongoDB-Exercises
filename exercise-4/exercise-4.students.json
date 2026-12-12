@@ -1,0 +1,348 @@
+[{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb004"
+  },
+  "name": "Student_1",
+  "courses": [
+    {
+      "title": "Express",
+      "score": 78
+    },
+    {
+      "title": "React",
+      "score": 74
+    },
+    {
+      "title": "Node.js",
+      "score": 76
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb005"
+  },
+  "name": "Student_2",
+  "courses": [
+    {
+      "title": "Express",
+      "score": 74
+    },
+    {
+      "title": "TypeScript",
+      "score": 66
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb006"
+  },
+  "name": "Student_3",
+  "courses": [
+    {
+      "title": "Node.js",
+      "score": 100
+    },
+    {
+      "title": "TypeScript",
+      "score": 64
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb007"
+  },
+  "name": "Student_4",
+  "courses": [
+    {
+      "title": "Node.js",
+      "score": 94
+    },
+    {
+      "title": "TypeScript",
+      "score": 100
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb008"
+  },
+  "name": "Student_5",
+  "courses": [
+    {
+      "title": "React",
+      "score": 89
+    },
+    {
+      "title": "MongoDB",
+      "score": 94
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb009"
+  },
+  "name": "Student_6",
+  "courses": [
+    {
+      "title": "Express",
+      "score": 90
+    },
+    {
+      "title": "Node.js",
+      "score": 92
+    },
+    {
+      "title": "React",
+      "score": 86
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00a"
+  },
+  "name": "Student_7",
+  "courses": [
+    {
+      "title": "MongoDB",
+      "score": 100
+    },
+    {
+      "title": "Node.js",
+      "score": 88
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00b"
+  },
+  "name": "Student_8",
+  "courses": [
+    {
+      "title": "Express",
+      "score": 69
+    },
+    {
+      "title": "React",
+      "score": 65
+    },
+    {
+      "title": "MongoDB",
+      "score": 78
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00c"
+  },
+  "name": "Student_9",
+  "courses": [
+    {
+      "title": "React",
+      "score": 72
+    },
+    {
+      "title": "TypeScript",
+      "score": 93
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00d"
+  },
+  "name": "Student_10",
+  "courses": [
+    {
+      "title": "React",
+      "score": 96
+    },
+    {
+      "title": "TypeScript",
+      "score": 89
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00e"
+  },
+  "name": "Student_11",
+  "courses": [
+    {
+      "title": "MongoDB",
+      "score": 70
+    },
+    {
+      "title": "Express",
+      "score": 87
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb00f"
+  },
+  "name": "Student_12",
+  "courses": [
+    {
+      "title": "Node.js",
+      "score": 99
+    },
+    {
+      "title": "TypeScript",
+      "score": 90
+    },
+    {
+      "title": "MongoDB",
+      "score": 74
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb010"
+  },
+  "name": "Student_13",
+  "courses": [
+    {
+      "title": "MongoDB",
+      "score": 91
+    },
+    {
+      "title": "Node.js",
+      "score": 91
+    },
+    {
+      "title": "Express",
+      "score": 89
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb011"
+  },
+  "name": "Student_14",
+  "courses": [
+    {
+      "title": "React",
+      "score": 97
+    },
+    {
+      "title": "Node.js",
+      "score": 96
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb012"
+  },
+  "name": "Student_15",
+  "courses": [
+    {
+      "title": "TypeScript",
+      "score": 61
+    },
+    {
+      "title": "React",
+      "score": 77
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb013"
+  },
+  "name": "Student_16",
+  "courses": [
+    {
+      "title": "MongoDB",
+      "score": 86
+    },
+    {
+      "title": "React",
+      "score": 98
+    },
+    {
+      "title": "Node.js",
+      "score": 80
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb014"
+  },
+  "name": "Student_17",
+  "courses": [
+    {
+      "title": "Node.js",
+      "score": 65
+    },
+    {
+      "title": "React",
+      "score": 71
+    },
+    {
+      "title": "Express",
+      "score": 76
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb015"
+  },
+  "name": "Student_18",
+  "courses": [
+    {
+      "title": "React",
+      "score": 67
+    },
+    {
+      "title": "MongoDB",
+      "score": 86
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb016"
+  },
+  "name": "Student_19",
+  "courses": [
+    {
+      "title": "Express",
+      "score": 75
+    },
+    {
+      "title": "Node.js",
+      "score": 64
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1d971d0a2e877d5f2bb017"
+  },
+  "name": "Student_20",
+  "courses": [
+    {
+      "title": "TypeScript",
+      "score": 99
+    },
+    {
+      "title": "MongoDB",
+      "score": 66
+    }
+  ]
+}]
